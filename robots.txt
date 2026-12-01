@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://veterinarisvilanovasl.vilanovailageltru.info/sitemap.xml
