@@ -3,8 +3,8 @@
   "short_name": "VETERINARIS VILANOVA S.L.",
   "start_url": "./",
   "display": "standalone",
-  "background_color": "#fbf8f9",
-  "theme_color": "#191318",
+  "background_color": "#f7fbfa",
+  "theme_color": "#0c2625",
   "icons": [
     {
       "src": "assets/img/icon-192.png",

@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Il·lustració d'una consulta amb armari de material i taulell">
+  <title>Il·lustració d'una consulta amb armari de material i taulell</title>
+
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fafcfc"/>
+      <stop offset="1" stop-color="#f7fbfa"/>
+    </linearGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a8c3bc"/>
+      <stop offset="1" stop-color="#849994"/>
+    </linearGradient>
+    <linearGradient id="win" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e2edea"/>
+      <stop offset="1" stop-color="#c7dbd6"/>
+    </linearGradient>
+    <linearGradient id="counter" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4e897e"/>
+      <stop offset="1" stop-color="#355e56"/>
+    </linearGradient>
+    <linearGradient id="beam" x1="0.5" y1="0" x2="0.72" y2="1">
+      <stop offset="0" stop-color="#fffdf6" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#fffdf6" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#wall)"/>
+
+  <!-- floor -->
+  <rect y="452" width="800" height="148" fill="url(#floor)"/>
+  <path d="M0 452h800" stroke="#29403f" stroke-width="2"/>
+
+  <!-- window with daylight -->
+  <rect x="66" y="86" width="272" height="238" rx="10" fill="url(#win)" stroke="#8ca19c" stroke-width="9"/>
+  <path d="M202 86v238M66 205h272" stroke="#8ca19c" stroke-width="7"/>
+  <path d="M66 324 338 86v238Z" fill="url(#beam)"/>
+
+  <!-- picture on the wall -->
+  <rect x="566" y="104" width="150" height="106" rx="6" fill="#e8eceb" stroke="#8ca19c" stroke-width="6"/>
+  <path d="M590 190l34-44 26 32 20-24 26 36Z" fill="#b2d5cf"/>
+  <circle cx="676" cy="132" r="10" fill="#5fa79a"/>
+
+  <!-- cabinet -->
+  <rect x="380" y="176" width="196" height="220" rx="8" fill="#f7fbfa" stroke="#8ca19c" stroke-width="5"/>
+  <path d="M478 176v220" stroke="#8ca19c" stroke-width="4"/>
+  <g fill="#b2d5cf" stroke="#29403f" stroke-width="2">
+    <rect x="400" y="206" width="52" height="34" rx="4"/>
+    <rect x="400" y="258" width="52" height="34" rx="4"/>
+    <rect x="504" y="206" width="52" height="34" rx="4"/>
+  </g>
+  <!-- cross -->
+  <g>
+    <circle cx="640" cy="222" r="44" fill="#f7fbfa" stroke="#29403f" stroke-width="4"/>
+    <path d="M640 200v44M618 222h44" stroke="#5fa79a" stroke-width="12" stroke-linecap="round"/>
+  </g>
+  <!-- counter -->
+  <rect x="356" y="396" width="212" height="18" rx="6" fill="#4e897e"/>
+  <path d="M366 414h192v74H366Z" fill="url(#counter)"/>
+  <g fill="#f7fbfa" stroke="#29403f" stroke-width="2.5">
+    <rect x="392" y="366" width="34" height="30" rx="4"/>
+    <rect x="440" y="358" width="26" height="38" rx="4"/>
+  </g>
+  <!-- plant -->
+  <g>
+    <path d="M716 452v-38" stroke="#376159" stroke-width="4"/>
+    <path d="M716 422c-18-8-26-24-24-38 14 2 24 14 24 28Z" fill="#549388"/>
+    <path d="M716 410c18-10 26-26 24-38-14 2-24 14-24 28Z" fill="#82bab0"/>
+    <path d="M698 452h36l-6 28h-24Z" fill="#355e56"/>
+  </g>
+</svg>
