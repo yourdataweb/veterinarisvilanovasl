@@ -1,10 +1,10 @@
 # VETERINARIS VILANOVA S.L.
 
-> Clínica veterinària a Avinguda del Garraf, 12, Vilanova i la Geltrú. VETERINARIS VILANOVA S.L., amb atenció directa i telèfon de contacte.
+> Clínica veterinària a Avinguda del Garraf, 12, , Vilanova i la Geltrú. VETERINARIS VILANOVA S.L., amb atenció directa i telèfon de contacte.
 
 Clínica veterinària · Vilanova i la Geltrú.
 
-VETERINARIS VILANOVA S.L. és clínica veterinària a Avinguda del Garraf, 12, a Vilanova i la Geltrú.
+VETERINARIS VILANOVA S.L. és clínica veterinària a Avinguda del Garraf, 12, , a Vilanova i la Geltrú.
 El que es fa aquí es fa amb qui ho necessita al davant: s'escolta què cal, es diu què es pot fer i es treballa amb el temps que necessita cada cas.
 
 ## Què s'hi fa
@@ -48,11 +48,11 @@ Trucar, explicar què cal i acordar quan es fa.
 
 ## Languages
 
-- [Català](https://veterinarisvilanovasl.vilanovailageltru.info/) — default
-- [Español](https://veterinarisvilanovasl.vilanovailageltru.info/es/)
-- [English](https://veterinarisvilanovasl.vilanovailageltru.info/en/)
+- [Català](https://veterinaris-vilanova-s-l.vilanovailageltru.info/) — default
+- [Español](https://veterinaris-vilanova-s-l.vilanovailageltru.info/es/)
+- [English](https://veterinaris-vilanova-s-l.vilanovailageltru.info/en/)
 
 ## Canonical
 
-- Home: https://veterinarisvilanovasl.vilanovailageltru.info
-- Sitemap: https://veterinarisvilanovasl.vilanovailageltru.info/sitemap.xml
+- Home: https://veterinaris-vilanova-s-l.vilanovailageltru.info
+- Sitemap: https://veterinaris-vilanova-s-l.vilanovailageltru.info/sitemap.xml
